@@ -12,7 +12,8 @@ def intro():
 
 def left_path():
     print("You walk left and find a mysterious glowing sword stuck in a stone.")
-    print("You have the power to control light, fly and shoot laser's and have a laser sword.") 
+    print("You have the power to control light, fly and shoot laser's and have the ability to create laser sword.") 
+    print("You are walking through the forrest and you feel a strong presence runshing your way, in a instant you take flight, create a laser sword and slash a 20 ft tall minotuar head off!")
 
 
 def right_path():
