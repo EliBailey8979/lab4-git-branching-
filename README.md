@@ -16,6 +16,7 @@ You will:
 
 - `main`: Original story starter
 - `hero-path`: _[Describe your changes here]_
+The hero picked the left path and was awarded a glowing sword. The hero has the ability to take flight, create laser swords and shoot lasers through their eyes. While patrolling in a forrest, the hero sense a strong presence rushing your way. The hero instantly takes flight, while simultaneously create a laser sword and slices off a 20ft minotaur head. Justice has been served and exists another day.
 - `villain-path`: _[Describe your changes here]_
 
 ## Final Checklist
