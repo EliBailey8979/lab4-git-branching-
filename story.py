@@ -19,6 +19,7 @@ def right_path():
     print("You walk right and encounter a talking squirrel who challenges you to a duel.")
     print("You have the ability to control time, summon and control black holes and absorb light ")
     print("One day you were out in the forrest playing fetch with your pet minotaur, you launched the ball miles away and your pet went to retrieve it. You've waited for hours for him to come back to find him decapitated.")
+    print("You see the one responsible flying away with a laser sword. On that day you vowed to take revenge on who you later find out to be the light hero.")
 
 def center_path():
    print("You choose neither you are now a powerless slug!")
