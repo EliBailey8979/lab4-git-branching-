@@ -17,6 +17,7 @@ You will:
 - `main`: Original story starter
 - `hero-path`: _[Describe your changes here]_
 - `villain-path`: _[Describe your changes here]_
+The villain who wasn't really a villain initially owns exotic species, one day while playing with one of their exotic species, they find a decapitated corpse of their pet. The now villain watches as the one responsible fly's off with a laser sword, leaving a grieving and angry villain. The villain vows to take their revenge on the light hero, which starts a war that the hero doesn't see coming.
 
 ## Final Checklist
 
